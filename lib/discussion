@@ -1,0 +1,15 @@
+
+name, mobile -> id, created at, updated at
+
+model class -> name, mobile, id, created at
+
+deserialization -> json spec - dart object
+serailization --> dart object -> json spec
+
+-- api data, database, storage
+
+model class -> fields, constrcutor, from, to 
+
+hive - box
+box name -> database name
+open -> box open
